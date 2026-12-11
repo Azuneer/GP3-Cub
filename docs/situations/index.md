@@ -10,14 +10,17 @@ Productions concrètes de notre groupe pour chaque situation professionnelle du 
 
     [Situation 1 : Préparation de la maquette et premiers paramétrages du serveur Windows 2025](bloc2-admin-sys/situation1-windows.md)  
     [Situation 2 : Installation d'un centre d'administration des serveurs Windows (WAC)](bloc2-admin-sys/situation2-wac.md)  
-    [Situation 3 : Gestion des versions avec Git et GitHub](bloc2-admin-sys/situation3-git.md)
+    [Situation 3 : Gestion des versions avec Git et GitHub](bloc2-admin-sys/situation3-git.md)  
+    [Situation 5 : Installation du service Active Directory](bloc2-admin-sys/situation5-active-directory.md)  
+    [Situation 6 : Création des ressources dans Active Directory](bloc2-admin-sys/situation6-ressources-ad.md)
 
 - :material-cog:{ .lg .middle } __Bloc 2 - Exploitation des services__
 
     ---
 
     [Activité 0 : Mise en place du contexte CUB](bloc2-services/activite0.md)  
-    [Activité 1 : Mise en place du service DNS resolveur (Unbound)](bloc2-services/activite1-dns-resolveur.md)
+    [Activité 1 : DNS résolveur Unbound et serveur secondaire BIND9](bloc2-services/activite1-dns-resolveur.md)  
+    [Activité 2 : Services Web, WordPress et scanner](bloc2-services/activite2-services-web.md)
 
 - :material-lan:{ .lg .middle } __Bloc 2 - Administration et supervision des réseaux__
 
@@ -33,7 +36,7 @@ Productions concrètes de notre groupe pour chaque situation professionnelle du 
     [Situation 1 : Phase d'analyse préalable](bloc3-cyber/situation1.md)  
     [Situation 2 : Premiers paramétrages d'un pare-feu](bloc3-cyber/situation2.md)  
     [Situation 3 : Routage et NAT](bloc3-cyber/situation3.md)  
-    [Situation 4 : Déploiement et sécurisation d’un bastion — en cours](bloc3-cyber/situation4.md)
+    [Situation 4 : Déploiement et sécurisation d’un bastion](bloc3-cyber/situation4.md)
 
 
 - :material-file-document-multiple:{ .lg .middle } __Toutes les productions du vault__

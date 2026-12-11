@@ -18,6 +18,10 @@ Toutes les notes sont reprises dans leur état actuel, y compris les productions
 - [Table NAT - CUB GP3](table-nat.md)
 - [Tables de routage - CUB GP3](tables-de-routage.md)
 
+- [Situation 5 : Installation du service Active Directory](../situations/bloc2-admin-sys/situation5-active-directory.md)
+- [Situation 6 : Création des ressources dans Active Directory](../situations/bloc2-admin-sys/situation6-ressources-ad.md)
+- [Activité 2 : Mise en place d’un service Web au sein d’une agence de l’entreprise CUB](../situations/bloc2-services/activite2-services-web.md)
+
 ## Documents et fichiers sources
 
 Les PDF sont les exports présents dans le vault ; ils peuvent être antérieurs aux fiches Web actualisées ci-dessus.
