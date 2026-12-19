@@ -91,20 +91,27 @@ nav:
           - situations/bloc2-admin-sys/situation1-windows.md
           - situations/bloc2-admin-sys/situation2-wac.md
           - situations/bloc2-admin-sys/situation3-git.md
+          - situations/bloc2-admin-sys/situation4-dhcp.md
           - situations/bloc2-admin-sys/situation5-active-directory.md
           - situations/bloc2-admin-sys/situation6-ressources-ad.md
+          - situations/bloc2-admin-sys/situation7-gpo.md
       - Bloc 2 - Exploitation des services:
           - situations/bloc2-services/activite0.md
           - situations/bloc2-services/activite1-dns-resolveur.md
           - situations/bloc2-services/activite2-services-web.md
+          - situations/bloc2-services/activite3-tls.md
       - Bloc 2 - Administration et supervision des réseaux:
           - situations/bloc2-reseaux/feuille-de-route.md
           - situations/bloc2-reseaux/activite0.md
+          - situations/bloc2-reseaux/activite2-inventaire.md
+          - situations/bloc2-reseaux/raid.md
       - Bloc 3 - Cybersécurité:
           - situations/bloc3-cyber/situation1.md
           - situations/bloc3-cyber/situation2.md
           - situations/bloc3-cyber/situation3.md
           - situations/bloc3-cyber/situation4.md
+          - situations/bloc3-cyber/situation5.md
+          - situations/bloc3-cyber/situation6.md
   - Ressources:
       - ressources/index.md
       - Toutes les productions: ressources/productions.md

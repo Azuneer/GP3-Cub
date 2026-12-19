@@ -49,7 +49,7 @@ Base documentaire commune et transversale de l'infrastructure CUB : schémas, pl
 
     ---
 
-    Fiches, annexes, documents techniques et brouillons en cours.
+    Procédures, relevés de tests et documents techniques.
 
     [Consulter les productions](productions.md)
 

@@ -38,7 +38,7 @@ Ce site compile produits de notre groupe : documentation technique, situations p
 
     Synthèses et bilans des situations professionnelles réalisées.
 
-    [:octicons-arrow-right-24: Consulter](sp/index.md)
+    [:octicons-arrow-right-24: Consulter](situations/index.md)
 
 - :material-folder-download:{ .lg .middle } __Ressources__
 

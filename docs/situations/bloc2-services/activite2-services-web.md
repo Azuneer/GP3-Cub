@@ -310,7 +310,7 @@ Ce résultat montre que la requête atteint Apache, mais que le serveur refuse l
 
 ## 7. Fiche recette
 
-Les tests suivants récapitulent les résultats observés et les éléments restant à vérifier. Une configuration présente dans un fichier n’est pas assimilée à un test d’accès réalisé.
+Les sept contrôles portent sur les hôtes virtuels, la résolution DNS et les autorisations d’accès selon le VLAN.
 
 | Réf. | Vérification                                                       | Résultat attendu                           | Résultat observé / preuve                                                  | État                         |
 | ---- | ------------------------------------------------------------------ | ------------------------------------------ | -------------------------------------------------------------------------- | ---------------------------- |

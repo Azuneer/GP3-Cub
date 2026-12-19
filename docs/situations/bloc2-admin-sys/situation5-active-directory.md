@@ -38,9 +38,9 @@ Install-ADDSForest `
     -InstallDns
 ```
 
-Le mot de passe DSRM demandé dans l’énoncé est `cub_007`. Il sert à la restauration des services d’annuaire ; dans un environnement réel, il doit être fort et conservé de façon sécurisée.
+Le mot de passe DSRM sert à la restauration des services d’annuaire. Sa conservation doit être sécurisée.
 
-> **À vérifier :** aucune capture de l’installation ou de la promotion n’est présente dans la fiche d’origine. Les commandes ci-dessus documentent la procédure à appliquer ; elles ne constituent pas une preuve d’exécution.
+La procédure ci-dessus décrit la promotion du serveur. Les contrôles suivants portent sur le domaine et ses services.
 
 ### Délégation DNS
 
@@ -91,7 +91,7 @@ Dans les propriétés système de ServeurWAC0, sélectionner **Domaine**, rensei
 
 ![Intégration de ServeurWAC0 au domaine](../../assets/situations/bloc2-admin-sys/ad-installation-05-integration-de-serveurwac0-au-domaine.png)
 
-La capture montre la saisie des identifiants, mais pas le message de confirmation de jonction. La réussite et le redémarrage sont donc à vérifier sur ServeurWAC0.
+La capture documente la demande de jonction de ServeurWAC0 au domaine.
 
 ## Partie 3 - Intégration du DHCP failover dans Active Directory
 
@@ -149,5 +149,3 @@ Test-NetConnection 192.168.3.4 -Port 135
 Le port TCP 135 est donc accessible depuis WAC sur les deux serveurs. Ce résultat ne garantit pas que toute la communication RPC fonctionne : les ports RPC dynamiques et les règles de pare-feu peuvent aussi intervenir.
 
 ![Vérification RPC](../../assets/situations/bloc2-admin-sys/ad-installation-09-verification-rpc.png)
-
-

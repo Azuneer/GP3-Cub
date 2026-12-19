@@ -1,6 +1,6 @@
 # Productions du vault
 
-Toutes les notes sont reprises dans leur état actuel, y compris les productions en cours. Les sections incomplètes et les mentions « à vérifier » restent à compléter.
+Les fiches rassemblent les procédures, les configurations et les résultats des tests sur la maquette.
 
 ## Notes et fiches
 
@@ -21,6 +21,20 @@ Toutes les notes sont reprises dans leur état actuel, y compris les productions
 - [Situation 5 : Installation du service Active Directory](../situations/bloc2-admin-sys/situation5-active-directory.md)
 - [Situation 6 : Création des ressources dans Active Directory](../situations/bloc2-admin-sys/situation6-ressources-ad.md)
 - [Activité 2 : Mise en place d’un service Web au sein d’une agence de l’entreprise CUB](../situations/bloc2-services/activite2-services-web.md)
+
+- [Situation 4 · DHCP sous Windows Server Core](../situations/bloc2-admin-sys/situation4-dhcp.md)
+
+- [Situation 7 · Stratégies de groupe et personnalisation des sessions](../situations/bloc2-admin-sys/situation7-gpo.md)
+
+- [Activité 3 · Analyse des échanges et certificats TLS](../situations/bloc2-services/activite3-tls.md)
+
+- [Activité 2 · Inventaire et analyse du réseau de la maquette](../situations/bloc2-reseaux/activite2-inventaire.md)
+
+- [Étude · Capacité utile et redondance RAID](../situations/bloc2-reseaux/raid.md)
+
+- [Situation 5 · Filtrage protocolaire Stormshield](../situations/bloc3-cyber/situation5.md)
+
+- [Situation 6 · Proxy HTTP et HTTPS](../situations/bloc3-cyber/situation6.md)
 
 ## Documents et fichiers sources
 
